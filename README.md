@@ -1,19 +1,15 @@
-<!--suppress HtmlDeprecatedTag, XmlDeprecatedElement -->
-<center><img alt="mod preview" src="https://upload.wikimedia.org/wikipedia/commons/7/70/Example.png"/></center>
-
-<center>
-A short quick summary of this mod
-</center>
+# Potion of Caring
+Adds a new Potion that prevents hostility, and brings mobs closer together.
 
 ---
 
-A long description of your mod, including 
-- Dot point lists of all features
+- You can make a Potion of Caring by brewing poison or slowness potions with a rose bush.
+- When an entity has the Caring effect, they start following the closest entity.
+  - If they are hostile, they will stop attacking.
 
-`path/to/config/files` if you have them
-
-Screenshots of features where possible
+![Splashing a pig with care.](https://cdn.modrinth.com/data/HZkf0ydf/images/a16b33508b7941f44303125ab0cfeac565da8161.png)
 
 ---
 
-A footnote for special thanks, credits, and other shoutouts - including "created at modfest" banners.
+This mod was inspired by the [Potion of Caring](https://minecraft.wiki/w/Potion_of_Caring) from [The Love and Hugs Update](https://minecraft.wiki/w/Java_Edition_15w14a).  
+Created at [ModFest 26](https://modfest.net/26) (Animation, Affection, Academia), in under 3 hours.  
