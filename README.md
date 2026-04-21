@@ -6,6 +6,7 @@ Adds a new Potion that prevents hostility, and brings mobs closer together.
 - You can make a Potion of Caring by brewing poison or slowness potions with a rose bush.
 - When an entity has the Caring effect, they start following the closest entity.
   - If they are hostile, they will stop attacking.
+  - Players are prevented from attacking, but can still move normally.
 
 ![Splashing a pig with care.](https://cdn.modrinth.com/data/HZkf0ydf/images/a16b33508b7941f44303125ab0cfeac565da8161.png)
 
