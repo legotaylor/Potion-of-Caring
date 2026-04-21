@@ -20,8 +20,8 @@ import net.minecraft.world.entity.ai.attributes.Attributes;
 
 public class MobEffectRegistry {
 	public static Holder<MobEffect> caring = register("caring", new CaringEffect(MobEffectCategory.BENEFICIAL, 9021858)
-		.addAttributeModifier(Attributes.ATTACK_DAMAGE, PotionOfCaring.idOf("effect.caring"), 0.0F, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)
-		.addAttributeModifier(Attributes.ATTACK_KNOCKBACK, PotionOfCaring.idOf("effect.caring"), 0.0F, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)
+		.addAttributeModifier(Attributes.ATTACK_DAMAGE, PotionOfCaring.idOf("effect.caring"), -1.0F, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)
+		.addAttributeModifier(Attributes.ATTACK_KNOCKBACK, PotionOfCaring.idOf("effect.caring"), -1.0F, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)
 	);
 
 	public static void onInitialize() {
