@@ -1,6 +1,8 @@
 # Potion of Caring
 Adds a new Potion that prevents hostility, and brings mobs closer together.
 
+> The repository has moved to https://git.gay/dannytaylor/Potion-of-Caring
+
 ---
 
 - You can make a Potion of Caring by brewing poison or slowness potions with a rose bush.
